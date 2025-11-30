@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Our Menu: Best Indian Cocktails and Fusion in New Delhi - Auréya </title>
+  <link rel="icon" href="fevicon.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet" rel="stylesheet" rel="stylesheet">
+  <style>
+    /* GLOBAL HEADER */
+  header.global-header{
+      position:sticky;top:0;z-index:60;
+      background:rgba(0,0,0,0.7);
+      backdrop-filter:blur(6px);
+      border-bottom:1px solid rgba(255,255,255,0.05);
+      font-family: 'Inter', sans-serif;
+  }
+  .global-header a {
+    text-decoration: none;
+  }
+  .global-header .wrap{
+      max-width:1200px;
+      margin:0 auto;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:18px
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:12px
+  }
+  .logo{
+      font-family:'Playfair Display',serif;
+      font-size:28px;color:goldenrod
+  }
+  /* Add this new rule to the CSS block (e.g., around line 36) */
+.brand-logo {
+  /* Set a small fixed size for the logo */
+  width: 60px; 
+  height: 60px;
+  /* Make it circular (optional, but a common logo style) */
+  /* Ensure it fits nicely into the line of text */
+  object-fit: contain; 
+}
+  .tagline{
+    font-size:12px;
+    color:rgba(255,255,255,0.7);
+    margin-bottom: -5px;
+  }
+  nav.main-nav a{
+      margin-left:18px;font-weight:600;font-size:14px;
+      padding:6px 10px;border-radius:8px;
+      color:rgba(255,255,255,0.85);
+  }
+  nav.main-nav a:hover{
+      background:rgba(255,255,255,0.05);
+      color:goldenrod;
+  }
+    html,body {
+      background-color: #1C1C1C; 
+      color: #ffffff; /* White for default text */
+      margin: 0;
+      padding: 0;
+    }
+    h1 {
+      font-family: "Playfair Display", serif;
+      font-size: 70px;
+      text-transform: uppercase;
+      color: goldenrod; /* Goldenrod */
+      position: relative;
+      z-index: 2;
+    }
+    h4 {
+      font-family: "Inter", sans-serif;
+      color: goldenrod; /* Goldenrod */
+      position: relative;
+      z-index: 2;
+    }
+    h3 {
+      font-family: "Playfair Display", serif;
+      font-size: 45px;
+      text-transform: uppercase;
+      color: goldenrod; /* Goldenrod */
+      margin-left: 20px;
+      margin-right: 20px;
+    }
+    h6 {
+      font-family: "Playfair Display", serif;
+      font-size: 15px;
+      text-transform: uppercase;
+      color: goldenrod; /* Goldenrod */
+      margin-left: 20px;
+      margin-right: 20px;
+      margin-bottom: 10px;
+    }
+    p {
+      font-family: "Inter", sans-serif;
+      font-size: 13px;
+      color: #ffffff; /* White */
+      margin-left: 20px;
+      margin-right: 20px;
+      margin-bottom: 10px;
+      min-height: 40px; /* Ensure consistent height for description */
+    }
+    .price {
+      font-family: "Inter", sans-serif;
+      color: navajowhite; /* Navajo White */
+      font-weight: bold;
+      margin-left: 20px;
+      margin-right: 20px;
+      margin-top: 10px;
+      margin-bottom: 15px;
+    }
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+    .hero {
+      position: relative;
+      padding: 5rem 2rem;
+      text-align: center;
+      overflow: hidden;
+      height: 25vh;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7));
+      z-index: 1;
+    }
+    .slideshow {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+    }
+    .slideshow img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      animation: slideshow 6s infinite;
+    }
+    .slideshow img:nth-child(1) {
+      animation-delay: 0s;
+    }
+    .slideshow img:nth-child(2) {
+      animation-delay: 2s;
+    }
+    .slideshow img:nth-child(3) {
+      animation-delay: 4s;
+    }
+    @keyframes slideshow {
+      0% { opacity: 0; }
+      16.67% { opacity: 1; }
+      33.33% { opacity: 1; }
+      50% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .btn{
+  background:goldenrod;
+  color:#000;
+  padding:12px 18px;
+  border-radius:12px;
+  font-weight:700;
+  text-decoration: none;
+  display:flex;
+  justify-content: flex-end;
+}
+/* PULSING GLOW ANIMATION */
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 0 8px rgba(255, 222, 173, 0.4), 0 0 20px rgba(255, 222, 173, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 14px rgba(255, 222, 173, 0.6), 0 0 28px rgba(255, 222, 173, 0.2);
+  }
+  100% {
+    box-shadow: 0 0 8px rgba(255, 222, 173, 0.4), 0 0 20px rgba(255, 222, 173, 0.15);
+  }
+}
+.btn.text {
+  display:flex;
+  justify-content: center;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+}
+.btn.text:hover {
+  animation: glowPulse 1.5s infinite alternate;
+  transform: translateY(-2px) scale(1.02);
+}
+
+
+
+
+
+    .section {
+      margin-bottom: 3rem;
+    }
+    .dish-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid navajowhite; /* Navajo White */
+      padding: 0;
+      border-radius: 8px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      overflow: hidden;
+      width: 300px; /* Fixed width for all cards */
+      min-height: 350px; /* Fixed minimum height for all cards */
+      display: flex;
+      flex-direction: column;
+    }
+    .dish-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 15px rgba(255, 222, 173, 0.3); /* Navajo White with opacity */
+    }
+    .dish-image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    /* Grid styles for different sections */
+    .starters-grid, .mains-grid, .sides-grid, .desserts-grid, .drinks-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 300px)); /* Fixed width for columns */
+      gap: 1.5rem;
+      justify-content: center; /* Center the grid items */
+    }
+    @media (max-width: 768px) {
+      .starters-grid, .mains-grid, .sides-grid, .desserts-grid, .drinks-grid {
+        grid-template-columns: 1fr; /* Single column for mobile */
+      }
+      .dish-card {
+        width: 100%; /* Full width on mobile */
+        max-width: 300px; /* Cap width to maintain consistency */
+        margin: 0 auto; /* Center cards on mobile */
+      }
+    }
+    /* Footer */
+    footer.global-footer{
+    margin-top:36px;
+    border-top:1px solid black;
+    padding:22px 0;
+    background-color: black;
+    line-height: normal;
+    font-family: "Inter", sans-serif;
+  }
+  .footer-inner{
+    max-width:1200px;
+    margin:0 auto;
+    display:flex;
+    justify-content:space-between;
+    gap:16px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+  }
+  .footer-col h4{
+    color:goldenrod;
+    margin:0 0 8px;
+    font-family:'Playfair Display',serif;
+  }
+  .footer-col a{
+    display:block;
+    color:rgba(255,255,255,0.85);
+    margin:6px 0;
+    font-size:14px
+  }
+
+  footer a {
+  color: #f3f3f3;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+  text-decoration: none;
+}
+
+footer a:hover {
+  opacity: 1;
+}
+
+/* --------------------- */
+/* PRINT-FRIENDLY VERSION */
+/* --------------------- */
+@media print {
+
+  /* Use white background and dark text for clarity */
+  body {
+    background: #1C1C1C !important;
+    color: white !important;
+  }
+
+  .page-break {
+    page-break-before: always;
+  }
+
+
+  /* Hide parts you don’t want on the PDF */
+  header.global-header,
+  .hero,
+  footer.global-footer {
+    display: none !important;
+  }
+
+  /* Center menu content and simplify layout */
+  .container {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  /* Simplify grid: 2 columns on A4, no animations */
+  .starters-grid,
+  .mains-grid,
+  .sides-grid,
+  .desserts-grid,
+  .drinks-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 1rem;
+  }
+
+  /* Make cards clean and minimal */
+  .dish-card {
+    border: 1px solid navajowhite !important;
+    background:  rgba(255, 255, 255, 0.05);
+    box-shadow: none !important;
+    page-break-inside: avoid;
+  }
+
+  .dish-image {
+    height: 150px;
+    object-fit: cover;
+  }
+
+  h3, h6 {
+    color: goldenrod !important;
+  }
+
+  .price {
+    color: navajowhite !important;
+    font-weight: bold;
+  }
+
+  /* Remove extra spacing between sections */
+  .section {
+    margin-bottom: 1.5rem;
+  }
+
+  /* Optional: add page numbers */
+  @page {
+    margin: 1cm;
+  }
+  body::after {
+    content: counter(page);
+    position: fixed;
+    bottom: 0.5cm;
+    right: 0.5cm;
+    font-size: 10px;
+    color: #888;
+  }
+}
+
+
+
+
+  </style>
+</head>
+<body>
+  <header class="global-header">
+    <div class="wrap">
+      <div class="brand">
+        <img src = "fevicon.png" alt = "Auréya logo" class = "brand-logo">
+        <div class="logo"> Auréya</div>
+        <div class="tagline">Tradition • Craft • Innovation</div>
+      </div>
+      <nav class="main-nav">
+        <a href="Home.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Menu.html">Menu</a>
+        <a href="Reservation.html"> Reservations </a>
+      </nav>
+    </div>
+  </header>
+  <div class="hero">
+    <div class="slideshow">
+      <img src="https://plus.unsplash.com/premium_photo-1670984940113-f3aa1cd1309a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870" alt="Slide 1">
+      <img src="https://png.pngtree.com/thumb_back/fw800/background/20250908/pngtree-elegant-fine-dining-restaurant-scene-delicious-food-wine-glasses-image_19017352.webp" alt="Slide 2">
+      <img src="https://images.unsplash.com/photo-1421622548261-c45bfe178854?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=869" alt="Slide 1">
+    </div>
+    <h1 style = "margin-top: 30px;">Menu</h1>
+  </div>
+  <!-- Hero Button Wrapper (place this right below the hero section) -->
+  <div class="cta-row">
+    <a class="btn btn text" href="Menu.pdf" target = "_blank">Download Menu</a>
+  </div>
+  
+
+
+  <div class="container">
+    <!-- Starters / Small Plates -->
+    <section class="section">
+      <h3>Bites & Beginnings</h3>
+      <div class="starters-grid">
+        <div class="dish-card">
+          <img src="gnocchi 1.png" alt="Garam Masala Gnocchi" class="dish-image">
+          <h6>Garam Masala Gnocchi</h6>
+          <p>Velvet potato gnocchi, kissed by roasted tomato makhani butter.</p>
+          <p class="price">₹1345</p>
+        </div>
+        <div class="dish-card">
+          <img src="tamarind.png" alt="Tamarind Glazed Duck Bao" class="dish-image">
+          <h6>Tamarind Glazed Duck Bao</h6>
+          <p>Soft bao, tangy tamarind glaze, crispy shallots, and curry leaf whispers.</p>
+          <p class="price"><strike>₹1643</strike> ₹1345 - Special Offer</p>
+        </div>
+        <div class="dish-card">
+          <img src="tempura.png" alt="Amritsari Tempura Cod" class="dish-image">
+          <h6>Amritsari Tempura Cod</h6>
+          <p>Light Japanese batter, bold Indian spices, paired with vibrant beet aioli.</p>
+          <p class="price">₹1494</p>
+        </div>
+        <div class="dish-card">
+          <img src="ceviche 1.png" alt="Mango Mustard Ceviche" class="dish-image">
+          <h6>Mango Mustard Ceviche</h6>
+          <p>Cured fish or tofu, Bengali kasundi, lime, and delicate mango pearls.</p>
+          <p class="price">₹1195</p>
+        </div>
+        <div class="dish-card">
+          <img src="dahi 1.png" alt="Dahi Puri Reimagined" class="dish-image">
+          <h6>Dahi Puri Reimagined</h6>
+          <p>Liquid nitrogen yogurt spheres, dusted with cumin and microgreens.</p>
+          <p class="price">₹1046</p>
+        </div>
+        <div class="dish-card">
+          <img src="chaat 1.png" alt="Kurkuri Avocado Chaat" class="dish-image">
+          <h6>Kurkuri Avocado Chaat</h6>
+          <p>Crispy avocado, spiced chickpeas, and a cloud of coriander foam.</p>
+          <p class="price">₹1121</p>
+        </div>
+        <div class="dish-card">
+          <img src="bruschetta 1.png" alt="Tandoori Bruschetta" class="dish-image">
+          <h6>Tandoori Bruschetta</h6>
+          <p>Roasted paneer, tomato kasundi, and fresh basil on crisp sourdough.</p>
+          <p class="price">₹971</p>
+        </div>
+        <div class="dish-card">
+          <img src="hummus.png" alt="Kesar Edamame Hummus" class="dish-image">
+          <h6>Kesar Edamame Hummus</h6>
+          <p>Saffron-kissed hummus, served with papad crisps.</p>
+          <p class="price">₹896</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mains -->
+    <section class="section">
+      <h3>Main Attractions</h3>
+      <div class="mains-grid">
+        <div class="dish-card">
+          <img src="curry.png" alt="Coconut Lemongrass Kofta Curry" class="dish-image">
+          <h6>Coconut Lemongrass Kofta Curry</h6>
+          <p>Thai-inspired coconut broth with tender paneer dumplings.</p>
+          <p class="price">₹2390</p>
+        </div>
+        <div class="dish-card">
+          <img src="paneer.png" alt="Chimichurri Paneer Steak" class="dish-image">
+          <h6>Chimichurri Paneer Steak</h6>
+          <p>Grilled paneer, vibrant South American herbs, and cumin couscous.</p>
+          <p class="price">₹2241</p>
+        </div>
+        <div class="dish-card">
+          <img src="ramen.png" alt="Goan Curry Ramen" class="dish-image">
+          <h6>Goan Curry Ramen</h6>
+          <p>Coconut-curry broth, silky noodles, and masala tofu crisps.</p>
+          <p class="price">₹2092</p>
+        </div>
+        <div class="dish-card">
+          <img src="tortellini.png" alt="Tikka Masala Tortellini" class="dish-image">
+          <h6>Tikka Masala Tortellini</h6>
+          <p>Stuffed pasta in roasted pepper gravy, finished with kasuri methi cream.</p>
+          <p class="price"><strike>₹2615</strike> ₹2092 - Special Offer</p>
+        </div>
+        <div class="dish-card">
+          <img src="risotto.png" alt="Tandoori Risotto Verde" class="dish-image">
+          <h6>Tandoori Risotto Verde</h6>
+          <p>Spiced spinach risotto, charred baby corn, and tandoor paneer.</p>
+          <p class="price">₹2540</p>
+        </div>
+        <div class="dish-card">
+          <img src="wellington.png" alt="Madras Curry Wellington" class="dish-image">
+          <h6>Madras Curry Wellington</h6>
+          <p>Flaky pastry encasing lentil-spiced vegetables, glazed with mint chutney.</p>
+          <p class="price">₹2689</p>
+        </div>
+        <div class="dish-card">
+          <img src="belly.png" alt="Nolen Gur Glazed Pork Belly" class="dish-image">
+          <h6>Nolen Gur Glazed Pork Belly</h6>
+          <p>Caramelized in jaggery and fennel, a sweet-savory dance.</p>
+          <p class="price">₹2839</p>
+        </div>
+        <div class="dish-card">
+          <img src="fish.png" alt="Mustard Crusted Salmon on Moilee Foam" class="dish-image">
+          <h6>Mustard Crusted Salmon on Moilee Foam</h6>
+          <p>South Indian moilee meets Nordic elegance in a delicate foam.</p>
+          <p class="price">₹2988</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sides & Breads -->
+    <section class="section">
+      <h3>Complements</h3>
+      <div class="sides-grid">
+        <div class="dish-card">
+          <img src="kulcha.png" alt="Cheese & Cumin Kulcha Bites" class="dish-image">
+          <h6>Cheese & Cumin Kulcha Bites</h6>
+          <p>Mini kulchas brushed with truffle oil, warm and indulgent.</p>
+          <p class="price">₹747</p>
+        </div>
+        <div class="dish-card">
+          <img src="naan.png" alt="Black Garlic Naan" class="dish-image">
+          <h6>Black Garlic Naan</h6>
+          <p>Charred and aromatic with a whisper of sweetness.</p>
+          <p class="price">₹598</p>
+        </div>
+        <div class="dish-card">
+          <img src="corn.png" alt="Masala Butter Corn Polenta" class="dish-image">
+          <h6>Masala Butter Corn Polenta</h6>
+          <p>Italian base infused with bold Indian soul.</p>
+          <p class="price">₹672</p>
+        </div>
+        <div class="dish-card">
+          <img src="brioche.png" alt="Curry Leaf Brioche Rolls" class="dish-image">
+          <h6>Curry Leaf Brioche Rolls</h6>
+          <p>Soft, aromatic rolls paired with saffron butter.</p>
+          <p class="price">₹523</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desserts -->
+    <section class="section">
+      <h3>Sweet Notes</h3>
+      <div class="desserts-grid">
+        <div class="dish-card">
+          <img src="filter.png" alt="Filter Coffee Pannacotta" class="dish-image">
+          <h6>Filter Coffee Pannacotta</h6>
+          <p>Smooth pannacotta with jaggery caramel and cocoa crumble.</p>
+          <p class="price">₹896</p>
+        </div>
+        <div class="dish-card">
+          <img src="jalebi.png" alt="Jalebi Cannoli" class="dish-image">
+          <h6>Jalebi Cannoli</h6>
+          <p>Crisp jalebi shells filled with saffron cream.</p>
+          <p class="price">₹822</p>
+        </div>
+        <div class="dish-card">
+          <img src="puff.png" alt="Cardamom Crème Puff" class="dish-image">
+          <h6>Cardamom Crème Puff</h6>
+          <p>Choux pastry with rich chai custard.</p>
+          <p class="price">₹747</p>
+        </div>
+        <div class="dish-card">
+          <img src="halwa.png" alt="Halwa Baklava" class="dish-image">
+          <h6>Halwa Baklava</h6>
+          <p>Semolina halwa layered in filo, with Pistachio Praline</p>
+          <p class="price">₹971</p>
+        </div>
+        <div class="dish-card">
+          <img src="gelato.png" alt="Turmeric & Honey Gelato" class="dish-image">
+          <h6>Turmeric & Honey Gelato</h6>
+          <p>Earthy gelato, plated with sesame brittle.</p>
+          <p class="price">₹672</p>
+        </div>
+        <div class="dish-card">
+          <img src="opera.png" alt="Kesar Opera Cake" class="dish-image">
+          <h6>Kesar Opera Cake</h6>
+          <p>Multi-layered cardamom sponge with white chocolate ganache.</p>
+          <p class="price">₹1046</p>
+        </div>
+        <div class="dish-card">
+          <img src="pavlova.png" alt="Rose & Coconut Pavlova" class="dish-image">
+          <h6>Rose & Coconut Pavlova</h6>
+          <p>Meringue shell with rose cream and tropical fruit.</p>
+          <p class="price">₹896</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cocktails / Mocktails -->
+    <section class="section">
+      <h3>Spirited Creations</h3>
+      <div class="drinks-grid">
+        <div class="dish-card">
+          <img src="chai.png" alt="Chai Old Fashioned" class="dish-image">
+          <h6>Chai Old Fashioned</h6>
+          <p>Spiced rum, jaggery syrup, and a hint of bitters.</p>
+          <p class="price">₹1121</p>
+        </div>
+        <div class="dish-card">
+          <img src="negroni.png" alt="Gulabi Negroni" class="dish-image">
+          <h6>Gulabi Negroni</h6>
+          <p>Rose vermouth, gin, and a twist of orange peel.</p>
+          <p class="price">₹1195</p>
+        </div>
+        <div class="dish-card">
+          <img src="nirvana.png" alt="Nirvana" class="dish-image">
+          <h6>Nirvana</h6>
+          <p>Mango, kaffir lime, and saffron fizz, a burst of serenity.</p>
+          <p class="price">₹1046</p>
+        </div>
+        <div class="dish-card">
+          <img src="mule.png" alt="The Maharaja Mule" class="dish-image">
+          <h6>The Maharaja Mule</h6>
+          <p>Vodka, tamarind, ginger beer, and fresh mint.</p>
+          <p class="price">₹1121</p>
+        </div>
+        <div class="dish-card">
+          <img src="serenity.png" alt="Serenity" class="dish-image">
+          <h6>Serenity</h6>
+          <p>Coconut water, lemongrass, basil, and elderflower.</p>
+          <p class="price">₹896</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="section">
+      <h3>Special Pairings</h3>
+      <div class="desserts-grid">
+        <div class="dish-card">
+          <img src="combo 1.png" alt="Taste of Auréya Combo" class="dish-image">
+          <h6>Taste of Auréya </h6>
+          <p>Garam Masala Gnocchi, Tikka Masala Tortellini, and Jalebi Cannoli.</p>
+          <p class="price"><strike>₹4781</strike> ₹4109</p>
+        </div>
+        <div class="dish-card">
+          <img src="combo 2.png" alt="Saffron Delight Combo" class="dish-image">
+          <h6>Saffron Delight</h6>
+          <p>Kesar Edamame Hummus, Coconut Lemongrass Kofta Curry, and Kesar Opera Cake.</p>
+          <p class="price"><strike>₹4333</strike> ₹3735</p>
+        </div>
+        <div class="dish-card">
+          <img src="combo 3.png" alt="Veggie Feast Combo" class="dish-image">
+          <h6>Veggie Feast</h6>
+          <p>Kurkuri Avocado Chaat, Madras Curry Wellington, and Turmeric & Honey Gelato.</p>
+          <p class="price"><strike>₹4482</strike> ₹3884</p>
+        </div>
+        <div class="dish-card">
+          <img src="combo 4.png" alt="Sip & Savor Combo" class="dish-image">
+          <h6>Sip & Savour</h6>
+          <p>Tandoori Bruschetta, Chimichurri Paneer Steak, and Nirvana Mocktail.</p>
+          <p class="price"><strike>₹4258</strike> ₹3660</p>
+        </div>
+      </div>
+    </section>
+  </div>
+  <footer class="global-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>Auréya</h4>
+        <p style="font-size:14px;max-width:320px;margin-top: 0; margin-left:0;">Fine Dining • Indian-Western Fusion • Modern Gastronomy & Curated Indulgence </p>
+      </div>
+      <div class="footer-col" style = "margin-left: -20px;">
+        <h4>Contact</h4>
+        <a href="tel:+911234567890">+91 12345 67890</a>
+        <a href="mailto:info@aureya.com" target = "_blank">info@aureya.com</a>
+        <a href="Reservation.html #reservation-form">Reserve a table</a>
+      </div>
+      <div class="footer-col">
+        <h4>Location</h4>
+        <a href="https://www.google.com/maps/place/Diplomatic+Enclave,+Chanakyapuri,+New+Delhi,+Delhi/@28.604306,77.1793206,15z/data=!3m1!4b1!4m6!3m5!1s0x390d1d58f2f2113b:0xa0d20f801ebb26a8!8m2!3d28.6036445!4d77.1905758!16s%2Fg%2F12hqkhwvw?entry=ttu&g_ep=EgoyMDI1MTAyMi4wIKXMDSoASAFQAw%3D%3D" target = "_blank">18 Magnolia Crescent, Diplomatic Enclave <br>
+          Chanakyapuri, New Delhi 110021 </a>
+        <a href="#">Tue–Sun, 6pm–11pm</a>
+      </div>
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <a href="#">X</a>
+        <a href="#">Instagram</a>
+        <a href="#">Threads</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

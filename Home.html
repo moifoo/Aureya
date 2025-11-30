@@ -1,0 +1,1078 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Experience the Best Indo-Western Cuisine at Auréya</title>
+  <link rel="icon" href="fevicon.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+    --bg: #1C1C1C;
+    --accent: goldenrod;
+    --muted: rgba(255,255,255,0.85);
+    --card: rgba(255,255,255,0.03);
+    --maxw: 1200px;
+    --banner: navajowhite;
+  }
+  *{box-sizing:border-box}
+  html,body{
+      margin:0;
+      background:var(--bg);
+      color:white;
+      font-family:'Inter',sans-serif
+  }
+  a{color:inherit;text-decoration:none;}
+
+  
+  header.global-header{
+      position:sticky;top:0;z-index:60;
+      background:rgba(0,0,0,0.7);
+      backdrop-filter:blur(6px);
+      border-bottom:1px solid rgba(255,255,255,0.05)
+  }
+  .global-header .wrap{
+      max-width:var(--maxw);
+      margin:0 auto;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:18px
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:12px
+  }
+  .logo{
+      font-family:'Playfair Display',serif;
+      font-size:28px;color:var(--accent)
+  }
+  /* Add this new rule to the CSS block (e.g., around line 36) */
+.brand-logo {
+  /* Set a small fixed size for the logo */
+  width: 60px; 
+  height: 60px;
+  /* Make it circular (optional, but a common logo style) */
+  /* Ensure it fits nicely into the line of text */
+  object-fit: contain; 
+}
+  .tagline{
+    font-size:12px;
+    color:rgba(255,255,255,0.7);
+    margin-bottom: -5px;
+  }
+  nav.main-nav a{
+      margin-left:18px;font-weight:600;font-size:14px;
+      padding:6px 10px;border-radius:8px;color:rgba(255,255,255,0.85);
+  }
+  nav.main-nav a:hover{
+      background:rgba(255,255,255,0.05);
+      color:var(--accent);
+  }
+
+  /* SPECIAL OFFERS BANNER */
+  .special-banner{
+    background:var(--banner);
+    color:#000;
+    text-align:center;
+    padding:10px;
+    font-weight:600;
+    overflow: hidden;
+  }
+  .special-banner span{
+    font-family:'Playfair Display',serif;
+  }
+  .marquee-container{
+    width:100%;
+    overflow:hidden;
+    white-space:nowrap;
+  }
+  .scrolling-text{
+    display:inline-block;
+    padding-left: 100%;
+    animation:marquee-animation 30s linear infinite;
+  }
+  @keyframes marquee-animation{
+    0%{transform:translateX(0)}
+    100%{transform:translateX(-100%)}
+  }
+
+  /* HERO (restored original) */
+.hero{
+  max-width:var(--maxw);
+  min-height: 400px;
+  margin:28px auto;
+  padding:28px;
+  display:grid;
+  grid-template-columns:1fr 460px;
+  gap:28px;
+  align-items:center;
+  background-image: url('homepage hero.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+  position: relative; /* important for overlay positioning */
+  overflow: hidden;   /* keeps overlay inside rounded corners */
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0,0,0,0.6) 25%, rgba(0,0,0,0.2) 75%);
+  z-index: 0;
+  border-radius: 12px;
+}
+.hero-left,
+.cta-row {
+  position: relative;
+  z-index: 1;
+}
+.hero:hover {
+  transform: scale(1.01);
+}
+.hero-left h1{
+  font-family:'Playfair Display',serif;
+  font-size:48px;
+  margin:0;
+  color:var(--accent)
+}
+.hero-left p{
+  color:var(--muted);
+  font-size:16px;
+  margin-top:12px;
+  max-width:60ch
+}
+.cta-row{
+  margin-top:18px;
+  display:flex;
+  gap:12px
+}
+.btn{
+  background:var(--accent);
+  color:#000;
+  padding:12px 18px;
+  border-radius:12px;
+  font-weight:700;
+}
+.btn.ghost{
+  background:transparent;
+  border:1px solid rgba(255,255,255,0.06);
+  color:var(--muted)
+}
+/* PULSING GLOW ANIMATION */
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 0 8px rgba(255, 222, 173, 0.4), 0 0 20px rgba(255, 222, 173, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 14px rgba(255, 222, 173, 0.6), 0 0 28px rgba(255, 222, 173, 0.2);
+  }
+  100% {
+    box-shadow: 0 0 8px rgba(255, 222, 173, 0.4), 0 0 20px rgba(255, 222, 173, 0.15);
+  }
+}
+
+/* HERO BUTTONS */
+.hero .btn {
+  position: relative;
+  background: var(--accent);
+  color: #000;
+  padding: 14px 22px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Ghost button variant */
+.hero .btn.ghost {
+  background: transparent;
+  border: 2px solid rgba(255,222,173,0.2);
+  color: var(--muted);
+}
+
+/* Hover effect with pop */
+.hero .btn:hover {
+  transform: translateY(-4px) scale(1.05);
+  animation: glowPulse 1.5s infinite alternate;
+}
+
+/* Click / active effect */
+.hero .btn:active {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 6px 14px rgba(255, 222, 173, 0.8);
+}
+
+.expect {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.expect-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  color: var(--accent);
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.expect-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.expect-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.05);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.expect-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.expect-img {
+  background-size: cover;
+  background-position: center;
+  height: 360px;
+  transition: transform 0.6s ease;
+}
+
+.expect-card:hover .expect-img {
+  transform: scale(1.08);
+}
+
+
+.expect-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  /* deeper and denser gradient for readability */
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.2) 0%,
+    rgba(0, 0, 0, 0.85) 80%
+  );
+  padding: 45px 30px 35px;
+  text-align: left;
+  color: #fff; /* base text color for contrast */
+}
+
+.expect-overlay h3 {
+  font-family: 'Playfair Display', serif;
+  color: #f1c77c; /* soft gold tone for clarity on dark bg */
+  font-size: 22px;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6); /* gives glow on light areas */
+}
+
+.expect-overlay p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  line-height: 1.7;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7); /* improves legibility on bright images */
+}
+
+.expect-card:hover .expect-img {
+  transform: scale(1.05);
+  filter: brightness(0.8);
+}
+
+
+/* Responsive */
+@media (max-width: 980px) {
+  .expect-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .expect-img {
+    height: 280px;
+  }
+
+  .expect-overlay {
+    text-align: center;
+    padding: 30px 20px;
+  }
+}
+
+
+.signature-dishes.showcase {
+  width: 100vw; /* full viewport width */
+  margin-bottom: 150px;
+  padding: 80px 0;
+  text-align: center;
+  background: radial-gradient(circle at center, rgba(255,255,255,0.05), rgba(0,0,0,0.9));
+  overflow: hidden; /* hides overflow cleanly while animating */
+}
+
+.signature-dishes.showcase h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--accent);
+  font-size: 42px;
+  margin-bottom: 50px;
+  letter-spacing: 1px;
+}
+
+/* Fix for the scrolling track */
+.dish-carousel {
+  display: flex;
+  gap: 30px;
+  width: max-content; /* makes width depend on children */
+  animation: scrollDishes 40s linear infinite;
+  /* padding-left: 100vw; starts off-screen so loop looks continuous */
+}
+
+.dish-card {
+  position: relative;
+  flex: 0 0 300px;
+  height: 380px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.04);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transition: transform 0.4s ease;
+}
+
+.dish-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.8);
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.dish-card:hover img {
+  transform: scale(1.1);
+  filter: brightness(1);
+}
+
+.dish-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0));
+}
+
+.dish-info h4 {
+  font-family: 'Playfair Display', serif;
+  color: var(--accent);
+  font-size: 20px;
+  margin: 0;
+}
+
+/* Continuous infinite scroll */
+@keyframes scrollDishes {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+  .dish-card { flex: 0 0 250px; height: 320px; }
+  .signature-dishes.showcase h2 { font-size: 34px; }
+}
+
+@media(max-width: 600px) {
+  .dish-card { flex: 0 0 200px; height: 260px; }
+}
+
+
+ 
+
+  /* REVIEWS with image slideshow */
+  /* REVIEWS with synchronized image slideshow */
+.reviews-wrap {
+  max-width: var(--maxw);
+  margin: 36px auto;
+  padding: 60px 26px;
+  border-radius: 14px;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  text-align: center;
+}
+
+.reviews-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 14px;
+  z-index: 0;
+}
+.reviews-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0,0,0,0.65) 25%, rgba(0,0,0,0.25) 75%);
+  border-radius: 14px;
+  z-index: 1;
+}
+
+
+/* --- IMAGE FADE TEMPLATE --- */
+.reviews-wrap img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 14px;
+  opacity: 0;
+  animation: slideshow 24s infinite;
+  z-index: 0;
+}
+
+.reviews-wrap img:nth-child(1) { animation-delay: 0s; }
+.reviews-wrap img:nth-child(2) { animation-delay: 8s; }
+.reviews-wrap img:nth-child(3) { animation-delay: 16s; }
+
+@keyframes slideshow {
+  0% { opacity: 0; }
+  8.33% { opacity: 1; }      /* fade in */
+  33.33% { opacity: 1; }     /* stay visible */
+  41.66% { opacity: 0; }     /* start fading out before next fades in */
+  100% { opacity: 0; }
+}
+
+
+/* --- REVIEW TEXT --- */
+.reviews {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+  margin-bottom: auto;
+}
+
+.reviews h2 {
+  color: var(--accent);
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+.review {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 18px;
+  margin: 0 auto;
+  border-radius: 10px;
+  opacity: 0;
+  transition: opacity 1s ease;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+}
+
+/* --- SYNCHRONIZED with IMAGE TIMING --- */
+.review:nth-child(2) { animation: showReview 24s infinite; animation-delay: 0s; }
+.review:nth-child(3) { animation: showReview 24s infinite; animation-delay: 8s; }
+.review:nth-child(4) { animation: showReview 24s infinite; animation-delay: 16s; }
+
+@keyframes showReview {
+  0% { opacity: 0; }
+  8.33% { opacity: 1; }
+  33.33% { opacity: 1; }
+  41.66% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+.review p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.review .who {
+  margin-top: 10px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+/* ---- STAR RATING ---- */
+.stars {
+  font-size: 22px;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+  background: linear-gradient(90deg, #ffcc00, #ffdd55, #fff3aa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glowStars 2.4s ease-in-out infinite alternate;
+}
+
+@keyframes glowStars {
+  0% { text-shadow: 0 0 6px rgba(255, 215, 0, 0.4); }
+  100% { text-shadow: 0 0 14px rgba(255, 215, 0, 0.85); }
+}
+
+/* ---- REVIEW CARD UPGRADE ---- */
+.review {
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 26px 28px;
+  border-radius: 14px;
+  transform: translate(-50%, 10px);
+  animation-timing-function: ease-in-out !important;
+}
+
+@keyframes showReview {
+  0% { opacity: 0; transform: translate(-50%, 18px); }
+  8.33% { opacity: 1; transform: translate(-50%, 0px); }
+  33.33% { opacity: 1; transform: translate(-50%, 0px); }
+  41.66% { opacity: 0; transform: translate(-50%, -10px); }
+  100% { opacity: 0; transform: translate(-50%, -10px); }
+}
+
+/* ---- TEXT UPGRADE ---- */
+.review p {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #f8f8f8;
+}
+
+.review .who {
+  margin-top: 14px;
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--accent);
+  opacity: 0.95;
+}
+
+
+/* AWARDS */
+.awards {
+  max-width: var(--maxw);
+  margin: 80px auto;
+  padding: 60px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.awards h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--accent);
+  font-size: 38px;
+  margin-bottom: 60px;
+  position: relative;
+}
+
+.awards h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), transparent);
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+
+.awards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 36px;
+  align-items: start;
+  justify-items: center;
+}
+
+.award-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  max-width: 300px;
+  aspect-ratio: 3 / 4;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 215, 0, 0.12);
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.05);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.award-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.15);
+}
+
+.award-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: brightness(70%) contrast(1.05);
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+/* Zoom & light up on hover */
+.award-card:hover img {
+  transform: scale(1.1);
+  filter: brightness(85%) contrast(1.1);
+}
+
+/* Text overlay */
+.award-card h2 {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 20px 10px;
+  background: linear-gradient(0deg, rgba(0,0,0,0.8), rgba(0,0,0,0));
+  color: #f8d56b;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  line-height: 1.4;
+  margin: 0;
+  text-align: center;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.award-card:hover h2 {
+  background: linear-gradient(0deg, rgba(0,0,0,0.9), rgba(0,0,0,0.2));
+  transform: translateY(-4px);
+}
+
+/* Optional subtle golden border glow */
+.award-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+  opacity: 0;
+}
+
+.award-card:hover::after {
+  opacity: 1;
+}
+
+
+
+/* NEWSLETTER */
+.newsletter {
+  max-width: var(--maxw);
+  margin: 50px auto;
+  padding: 40px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(255,215,0,0.05), rgba(255,215,0,0.1));
+  border-radius: 16px;
+  transition: transform 0.3s ease;
+}
+
+.newsletter:hover {
+transform: scale(1.01);
+}
+
+.newsletter h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--accent);
+  margin-bottom: 16px;
+  font-size: 32px;
+}
+
+.newsletter p {
+  font-size: 16px;
+  margin-bottom: 24px;
+  color: var(--muted);
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.newsletter-form input {
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: none;
+  font-size: 14px;
+  flex: 1 1 250px;
+  max-width: 400px;
+}
+
+.newsletter-form button {
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: none;
+  background: var(--accent);
+  color: #000;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  text-decoration: bold;
+}
+
+.newsletter-form button:hover {
+  transform: scale(1.05);
+  font-weight: 700;
+  text-decoration: bold;
+}
+
+
+
+
+  /* FOOTER */
+  footer.global-footer{
+    margin-top:36px;
+    border-top:1px solid black;
+    padding:22px 0;
+    background-color: black;
+    line-height: normal;
+  }
+  .footer-inner{
+    max-width:var(--maxw);
+    margin:0 auto;
+    display:flex;
+    justify-content:space-between;
+    gap:16px;
+    align-items:flex-start;
+    flex-wrap:wrap;
+  }
+  .footer-col h4{
+    color:var(--accent);
+    margin:0 0 8px;
+    font-family:'Playfair Display',serif
+  }
+  .footer-col a{
+    display:block;
+    color:var(--muted);
+    margin:6px 0;
+    font-size:14px
+  }
+
+  footer a {
+  color: #f3f3f3;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+footer a:hover {
+  opacity: 1;
+}
+
+
+  /* RESPONSIVE */
+  @media(max-width:980px){
+    .hero{grid-template-columns:1fr}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .expect{grid-template-columns:1fr}
+  }
+  @media(max-width:520px){
+    .logo{font-size:22px}
+    .hero-left h1{font-size:34px}
+    .gallery img{height:120px}
+  }
+  </style>
+</head>
+<body>
+  <header class="global-header">
+    <div class="wrap" style = "margin-left: 58px;">
+      <div class="brand">
+        <img src = "fevicon.png" alt = "Auréya logo" class = "brand-logo">
+        <div class="logo"> Auréya</div>
+        <div class="tagline">Tradition • Craft • Innovation</div>
+      </div>
+      <nav class="main-nav" style = "margin-right: -35px;">
+        <a href="Home.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Menu.html">Menu</a>
+        <a href="Reservation.html">Reservations</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- SPECIAL OFFERS BANNER -->
+  <div class="special-banner">
+    <span> 
+      <div class = "marquee-container">
+        <div class = "scrolling-text">First-time customers get a FREE glass of premium wine with any entrée purchase! Ask your server for details. Cheers! 🍷</div>
+      </div>
+    </span>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Culinary Alchemy: Indian Flavours Reimagined</h1>
+        <p>Aureya blends India’s timeless flavours with contemporary Western techniques. Explore our evolving menu of starters, inspired mains, and bespoke sides, crafted with the freshest seasonal ingredients.</p>
+        <div class="cta-row">
+          <a class="btn" href="Menu.html">View Our Current Menu</a>
+          <a class="btn ghost" href="Reservation.html #reservation-form">Reserve Your Table Now</a>
+        </div>
+      </div>
+      </section>
+      
+      <section class="expect">
+        <h2 class="expect-title">Beyond the Plate</h2>
+        <div class="expect-grid">
+          <div class="expect-card">
+            <div class="expect-img" style="background-image:url('https://plus.unsplash.com/premium_photo-1686285540093-0613f74311dd?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZmFybWVycyUyMG1hcmtldHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500');"></div>
+            <div class="expect-overlay">
+              <h3>Seasonal & Sourced</h3>
+              <p>Our chefs partner with local purveyors and use seasonal, high-quality produce to ensure every dish is vibrant, fresh, and innovative.</p>
+            </div>
+          </div>
+      
+          <div class="expect-card">
+            <div class="expect-img" style="background-image:url('https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=870');"></div>
+            <div class="expect-overlay">
+              <h3>Ambience</h3>
+              <p>Low-lit dining rooms, curated playlists, and an open kitchen for an immersive experience that delights every sense.</p>
+            </div>
+          </div>
+      
+          <div class="expect-card">
+            <div class="expect-img" style="background-image:url('https://images.unsplash.com/photo-1665422265873-ee82b042f337?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=1374');"></div>
+            <div class="expect-overlay">
+              <h3>Golden Concoctions</h3>
+              <p>Explore a bar menu of bold, Indian-inspired craft cocktails and refreshing, complex house-made mocktails that shimmer like gold.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+    
+
+       <section class="signature-dishes showcase">
+        <h2>Chef’s Selections</h2>
+        <div class="dish-carousel">
+          <div class="dish-card">
+            <img src="gnocchi 1.png" alt="Garam Masala Gnocchi">
+            <div class="dish-info">
+              <h4>Garam Masala Gnocchi</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="fish.png" alt="Mustard Crusted Salmon on Moilee Foam">
+            <div class="dish-info">
+              <h4>Mustard Crusted Salmon on Moilee Foam</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="tamarind.png" alt="Tamarind Glazed Duck Bao">
+            <div class="dish-info">
+              <h4>Tamarind Glazed Duck Bao</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="ramen.png" alt="Goan Curry Ramen">
+            <div class="dish-info">
+              <h4>Goan Curry Ramen</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="bruschetta 1.png" alt="Tandoori Bruschetta">
+            <div class="dish-info">
+              <h4>Tandoori Bruschetta</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="curry.png" alt="Coconut Lemongrass Kofta Curry">
+            <div class="dish-info">
+              <h4>Coconut Lemongrass Kofta Curry</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="chaat 1.png" alt="Kurkuri Avocado Chaat">
+            <div class="dish-info">
+              <h4>Kurkuri Avocado Chaat</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="belly.png" alt="Nolen Gur Glazed Pork Belly">
+            <div class="dish-info">
+              <h4>Nolen Gur Glazed Pork Belly</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="gnocchi 1.png" alt="Garam Masala Gnocchi">
+            <div class="dish-info">
+              <h4>Garam Masala Gnocchi</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="fish.png" alt="Mustard Crusted Salmon on Moilee Foam">
+            <div class="dish-info">
+              <h4>Mustard Crusted Salmon on Moilee Foam</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="tamarind.png" alt="Tamarind Glazed Duck Bao">
+            <div class="dish-info">
+              <h4>Tamarind Glazed Duck Bao</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="ramen.png" alt="Goan Curry Ramen">
+            <div class="dish-info">
+              <h4>Goan Curry Ramen</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="bruschetta 1.png" alt="Tandoori Bruschetta">
+            <div class="dish-info">
+              <h4>Tandoori Bruschetta</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="curry.png" alt="Coconut Lemongrass Kofta Curry">
+            <div class="dish-info">
+              <h4>Coconut Lemongrass Kofta Curry</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="chaat 1.png" alt="Kurkuri Avocado Chaat">
+            <div class="dish-info">
+              <h4>Kurkuri Avocado Chaat</h4>
+            </div>
+          </div>
+          <div class="dish-card">
+            <img src="belly.png" alt="Nolen Gur Glazed Pork Belly">
+            <div class="dish-info">
+              <h4>Nolen Gur Glazed Pork Belly</h4>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      
+      
+      
+      <section class="reviews-wrap">
+        <!-- Background slideshow images -->
+        <img src="https://plus.unsplash.com/premium_photo-1663076035579-727173643e51?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=853" alt="">
+        <img src="https://plus.unsplash.com/premium_photo-1723122130828-06edb99d8909?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870" alt="">
+        <img src="https://plus.unsplash.com/premium_photo-1661718977247-f8b63cedc622?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870" alt="">
+      
+        <!-- <div class="reviews">
+          <h2>Voices of Delight</h2>
+        
+          <div class="review">
+            <div class="stars">★★★★★</div>
+            <p>"An exquisite fusion of Indian vibrance and Western sophistication..."</p>
+            <div class="who">— Digital Diner</div>
+          </div>
+        
+          <div class="review">
+            <div class="stars">★★★★★</div>
+            <p>"Absolutely unforgettable dining experience..."</p>
+            <div class="who">— The Taste Journal</div>
+          </div>
+        
+          <div class="review">
+            <div class="stars">★★★★☆</div>
+            <p>"Perfect ambience, thoughtful courses..."</p>
+            <div class="who">— Food Culture India</div>
+          </div>
+        </div> -->
+
+        <div class="reviews">
+          <h2>Voices of Delight</h2>
+        
+          <div class="review">
+            <div class="stars">★★★☆☆</div>
+            <p>"The dishes had a nice balance of flavor, and the atmosphere felt warm and welcoming. A comfortable spot for a relaxed evening out."</p>
+            <div class="who">— Priya S.</div>
+          </div>
+        
+          <div class="review">
+            <div class="stars">★★★☆☆</div>
+            <p>"I really liked the portion sizes and the pacing of the meal. The staff checked in just enough without hovering, which made the experience smooth."</p>
+            <div class="who">— Arjun M.</div>
+          </div>
+        
+          <div class="review">
+            <div class="stars">★★★★☆</div>
+            <p>"The menu had some refreshing twists on familiar dishes, and most of them were genuinely enjoyable. Overall, a solid dining experience worth trying."</p>
+            <div class="who">— Neha K.</div>
+          </div>
+        </div>
+        
+        
+        
+      </section>
+      
+      
+      <section class="awards">
+        <h2>The Hall of Distinction</h2>
+        <div class="awards-grid">
+          <div class="award-card">
+            <img src="award 1.png" alt="Award 1">
+            <h2> Culinary Excellence Award 2024</h2>
+          </div>
+          <div class="award-card">
+            <img src="james beard.png" alt="Award 2">
+            <h2> James Beard Foundation Award for Outstanding Restaurant</h2>
+          </div>
+          <div class="award-card">
+            <img src="la liste.png" alt="Press Feature">
+            <h2> Feature in LaListe</h2>
+          </div>
+          <div class="award-card">
+            <img src="award 3.png" alt="Award 3">
+            <h2> Global Cuisine Masters Award of Excellence</h2>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <h2>Join the Circle</h2>
+        <p>Be the first to know about new menus, events, and seasonal experiences.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+      
+      
+      
+   
+
+  <footer class="global-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>Auréya</h4>
+        <p style="font-size:14px;max-width:320px;margin-top: 0;">Fine Dining • Indian-Western Fusion • Modern Gastronomy & Curated Indulgence</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+911234567890">+91 12345 67890</a>
+        <a href="mailto:info@aureya.com" target = "_blank">info@aureya.com</a>
+        <a href="Reservation.html #reservation-form">Reserve a table</a>
+      </div>
+      <div class="footer-col">
+        <h4>Location</h4>
+        <a href="https://www.google.com/maps/place/Diplomatic+Enclave,+Chanakyapuri,+New+Delhi,+Delhi/@28.604306,77.1793206,15z/data=!3m1!4b1!4m6!3m5!1s0x390d1d58f2f2113b:0xa0d20f801ebb26a8!8m2!3d28.6036445!4d77.1905758!16s%2Fg%2F12hqkhwvw?entry=ttu&g_ep=EgoyMDI1MTAyMi4wIKXMDSoASAFQAw%3D%3D" target = "_blank">18 Magnolia Crescent, Diplomatic Enclave <br>
+          Chanakyapuri, New Delhi 110021 </a>
+        <a href="#">Tue–Sun, 6pm–11pm</a>
+      </div>
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <a href="#">X</a>
+        <a href="#">Instagram</a>
+        <a href="#">Threads</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
