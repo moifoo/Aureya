@@ -45,8 +45,8 @@ A multi-page website for **Auréya**, a fictional Indo-Western fine dining resta
 No install is needed. Clone the repo and open `index.html` in a browser:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
-cd YOUR-REPO-NAME
+git clone https://github.com/moifoo/Aureya.git
+cd Aureya
 ```
 
 Or serve it with any static server:
