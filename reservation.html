@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservations - Auréya</title>
+  <meta name="description" content="Reserve a table at Auréya, an Indo-Western fine dining restaurant in New Delhi. See opening hours, contact details and how to find us.">
+  <meta name="theme-color" content="#1c1c1c">
+  <link rel="icon" href="images/brand/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/reservation.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="global-header">
+    <div class="wrap">
+      <div class="brand">
+        <img class="brand-logo" src="images/brand/favicon.png" alt="">
+        <div class="brand-name">Auréya</div>
+        <div class="tagline">Tradition • Craft • Innovation</div>
+      </div>
+      <nav class="main-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="reservation.html" aria-current="page">Reservations</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <section class="section">
+        <h1>Dining at Auréya</h1>
+        <p>Reserve your table in advance for a seamless dining experience. After submitting the form, you’ll receive an email confirming your request and informing you whether your table is booked or wait-listed. If confirmed, we’ll share your reservation details and a secure payment link.</p>
+        <p>Walk-ins are welcome based on availability, and we can add you to a same-day waitlist if needed.</p>
+        <p>For accessibility needs, dietary preferences, or special occasions, let us know—we’ll be happy to assist.</p>
+      </section>
+
+      <section class="section reservation-form" id="reservation-form">
+        <h2>Reserve Your Table</h2>
+        <form action="mailto:info@aureya.com" method="post" enctype="text/plain">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" autocomplete="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+
+          <label for="reservationDate">Reservation Date</label>
+          <input type="date" id="reservationDate" name="reservationDate" required>
+
+          <label for="reservationTime">Time</label>
+          <input type="time" id="reservationTime" name="reservationTime" required>
+
+          <label for="guests">Number of Guests</label>
+          <select id="guests" name="guests" required>
+            <option value="">Select</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12">12</option>
+            <option value="13">13</option>
+            <option value="14">14</option>
+          </select>
+
+          <label for="seating">Seating Preference (optional)</label>
+          <textarea id="seating" name="seating" rows="2" placeholder="E.g., Near the window, quiet corner, terrace seating"></textarea>
+
+          <label for="specialRequests">Special Requests / Dietary Preferences (optional)</label>
+          <textarea id="specialRequests" name="specialRequests" rows="3" placeholder="E.g., Vegan, gluten-free, allergy to nuts, birthday celebration"></textarea>
+
+          <label for="occasion">Occasion (optional)</label>
+          <textarea id="occasion" name="occasion" rows="2" placeholder="E.g., Anniversary, birthday, romantic dinner"></textarea>
+
+          <label for="additionalQueries">Additional Queries</label>
+          <textarea id="additionalQueries" name="additionalQueries" rows="2" placeholder="Any other questions or details you’d like us to know"></textarea>
+
+          <div class="newsletter-optin">
+            <input type="checkbox" id="newsletter" name="newsletter">
+            <label for="newsletter">I’d like to receive updates and special offers.</label>
+          </div>
+
+          <button type="submit">Reserve Now</button>
+        </form>
+      </section>
+
+      <section class="section info-section">
+        <div class="info-box">
+          <h2>Operating Hours</h2>
+          <p>Tuesday–Sunday: 6:00 PM–11:00 PM</p>
+          <p>Closed on Mondays</p>
+        </div>
+        <div class="info-box">
+          <h2>Contact</h2>
+          <p>Phone: <a href="tel:+1234567890">+1 234 567 890</a></p>
+          <p>Email: <a href="mailto:info@aureya.com">info@aureya.com</a></p>
+          <p>Follow us:</p>
+          <p>
+            <a href="#">X</a> <span aria-hidden="true">|</span>
+            <a href="#">Instagram</a> <span aria-hidden="true">|</span>
+            <a href="#">Threads</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="section map-container">
+        <iframe title="Map showing Auréya's location in Diplomatic Enclave, Chanakyapuri, New Delhi" src="https://www.google.com/maps?q=Diplomatic+Enclave,+Chanakyapuri,+New+Delhi,+India&amp;output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </section>
+    </div>
+  </main>
+
+  <footer class="global-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h2 class="footer-title">Auréya</h2>
+        <p>Fine Dining • Indian-Western Fusion • Modern Gastronomy &amp; Curated Indulgence</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <a href="tel:+911234567890">+91 12345 67890</a>
+        <a href="mailto:info@aureya.com">info@aureya.com</a>
+        <a href="reservation.html#reservation-form">Reserve a table</a>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Location</h2>
+        <a href="https://www.google.com/maps/place/Diplomatic+Enclave,+Chanakyapuri,+New+Delhi,+Delhi/@28.604306,77.1793206,15z/data=!3m1!4b1!4m6!3m5!1s0x390d1d58f2f2113b:0xa0d20f801ebb26a8!8m2!3d28.6036445!4d77.1905758!16s%2Fg%2F12hqkhwvw?entry=ttu&amp;g_ep=EgoyMDI1MTAyMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">18 Magnolia Crescent, Diplomatic Enclave<br>Chanakyapuri, New Delhi 110021</a>
+        <p class="footer-line">Tue–Sun, 6pm–11pm</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Follow</h2>
+        <a href="#">X</a>
+        <a href="#">Instagram</a>
+        <a href="#">Threads</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

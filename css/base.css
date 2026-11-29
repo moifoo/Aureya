@@ -1,0 +1,29 @@
+:root {
+  --bg: #1c1c1c;
+  --accent: goldenrod;
+  --banner: navajowhite;
+  --muted: rgba(255, 255, 255, 0.85);
+  --maxw: 1200px;
+  --gutter: 24px;
+  --font-body: 'Inter', sans-serif;
+  --font-display: 'Playfair Display', serif;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: #fff;
+  font-family: var(--font-body);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
